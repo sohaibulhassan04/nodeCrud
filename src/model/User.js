@@ -1,7 +1,7 @@
-const { DataTypes } = require("sequelize");
-const sequelize = require("../config/db");
+import { DataTypes } from "sequelize";
+import { sequelize } from "../config/db.js";
 
-const User = sequelize.define("User", {
+export default sequelize.define("User", {
     id: {
         type: DataTypes.INTEGER,
         primaryKey: true,
@@ -32,6 +32,4 @@ const User = sequelize.define("User", {
     }, {    
     timestamps: true
 });
-
-module.exports = User;  
     
